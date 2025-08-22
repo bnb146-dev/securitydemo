@@ -1,0 +1,13 @@
+### POST Login request
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "testUser",
+  "password": "secureUserPass123"
+}
+
+### DELETE request
+DELETE http://localhost:8080/tutorials/testTutorial2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDc0NjI2NCwiaWF0IjoxNzU0NzQ1MzY0LCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.y8pqAa2QJAQbAywi7bYa7J0N6jFkwGWJFQDzBtcqHyQ

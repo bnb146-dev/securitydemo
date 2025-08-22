@@ -1,0 +1,25 @@
+### POST Login request
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "testUser",
+  "password": "secureUserPass123"
+}
+
+### POST Logout request
+POST http://localhost:8080/auth/logout
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDc0NDMyNSwiaWF0IjoxNzU0NzQzNDI1LCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.uZdrl1t9QBJLRJVFhSUtGH_gY64wF-ul4tE4fC_BVOg
+
+{
+  "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDc4NjYyNSwiaWF0IjoxNzU0NzQzNDI1fQ.d10_GObGySqZHtNty83tGv-c7jLYPzxurPS11nKw6mU"
+}
+
+### POST Refresh Token Request
+POST http://localhost:8080/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDc4NjYyNSwiaWF0IjoxNzU0NzQzNDI1fQ.d10_GObGySqZHtNty83tGv-c7jLYPzxurPS11nKw6mU"
+}

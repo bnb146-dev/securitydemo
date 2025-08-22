@@ -1,0 +1,56 @@
+### POST request to login
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "testUser",
+  "password": "secureUserPass123"
+}
+
+HTTP/1.1 200
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; form-action 'self';
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 08 Aug 2025 13:51:32 GMT
+
+{
+"authToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDY2MTk5MiwiaWF0IjoxNzU0NjYxMDkyLCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.xJBa95JU9JwvU8wNHr7BoL64o3i0yMi7eHrlvjZ1tmA",
+"refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDcwNDI5MiwiaWF0IjoxNzU0NjYxMDkyfQ.7MNsncW-P7Ls_cwieMMtzCnS85GTc_ZDP0WaF7FjFL0",
+"username": "testUser",
+"expiresAt": 1754661992000,
+"roles": [
+"ROLE_USER"
+]
+}
+
+
+### GET Request with tampered JWT
+GET http://localhost:8080/tutorials
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlcjEiLCJleHAiOjE3NTQ2NjYxMzksImlhdCI6MTc1NDY2NTIzOSwicm9sZXMiOlsiUk9MRV9VU0VSIl19.s5Y1bsI6-2XFFE7qIjDm_-c5fbobR4SvOxEa4evT_bg
+
+
+HTTP/1.1 401
+WWW-Authenticate: Bearer error="invalid_token", error_description="An error occurred while attempting to decode the Jwt: Signed JWT rejected: Invalid signature", error_uri="https://tools.ietf.org/html/rfc6750#section-3.1"
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; form-action 'self';
+Content-Length: 0
+Date: Fri, 08 Aug 2025 15:08:02 GMT
+
+<Response body is empty>
+
+Response code: 401; Time: 11ms (11 ms); Content length: 0 bytes (0 B)

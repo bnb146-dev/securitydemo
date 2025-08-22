@@ -1,0 +1,142 @@
+POST http://localhost:8080/auth/login
+Content-Type: application/json; charset=utf-8
+
+{
+"username":"testUser",
+  "password":"secureUserPass123"
+}
+
+<> 2025-08-08T155132.200.json
+<> 2025-08-08T155115.200.json
+<> 2025-08-07T142958.200.json
+<> 2025-08-07T012759.200.json
+<> 2025-08-07T005124.200.json
+<> 2025-08-07T004610.200.json
+<> 2025-08-07T002946.200.json
+<> 2025-08-06T232730.200.json
+<> 2025-08-06T232557.200.json
+<> 2025-08-06T220344.200.json
+<> 2025-08-06T193020.200.json
+<> 2025-08-06T192748.200.json
+<> 2025-08-06T180640.200.json
+<> 2025-08-06T172148.401.json
+<> 2025-08-06T172136.200.json
+<> 2025-08-06T165122.200.json
+
+###
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "testMod",
+  "password": "moderatorPass123"
+}
+
+<> 2025-08-07T012322.200.json
+<> 2025-08-07T005635.200.json
+
+###
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "username": "newTestUser",
+  "password": "securePass-123"
+}
+
+<> 2025-08-07T142353.200.json
+<> 2025-08-07T082053.200.json
+
+###
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "newTestUser",
+  "password": "securePass-123"
+}
+
+<> 2025-08-07T142403.200.json
+<> 2025-08-07T082303.200.json
+
+###
+POST http://localhost:8080/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDYxMjk5OCwiaWF0IjoxNzU0NTY5Nzk4fQ.iAXjqD6jfqXK64AOR4eAlVfYEYGlric35Ndto7sQQDs"
+}
+
+<> 2025-08-07T143228.200.json
+<> 2025-08-07T142806.401.json
+<> 2025-08-07T142629.401.json
+<> 2025-08-07T082413.500.json
+
+###
+POST http://localhost:8080/auth/logout
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJuZXdUZXN0VXNlciIsImV4cCI6MTc1NDU3MDM0MywiaWF0IjoxNzU0NTY5NDQzLCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.QbpKS266NM8rq2HWfSNDdoKTLVHod_ZNYn88kSOTfWg
+
+{
+  "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJuZXdUZXN0VXNlciIsImV4cCI6MTc1NDYxMjY0MywiaWF0IjoxNzU0NTY5NDQzfQ.nszhR5ZJb0XV91kUcc7Zhcdu4mgZMe3r2H5B3GnYlJ8"
+}
+
+<> 2025-08-07T142749.200.json
+
+###
+GET http://localhost:8080/tutorials
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDUyMzc3OCwiaWF0IjoxNzU0NTIyODc4LCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.QL5DvwCuXkZIfzJ1lBQcWt2624j47mifZRTxIQyLLqQ
+
+<> 2025-08-07T012847.200.json
+<> 2025-08-07T003033.200.json
+<> 2025-08-06T232806.403.json
+<> 2025-08-06T232646.200.json
+<> 2025-08-06T220557.200.json
+<> 2025-08-06T220417.200.json
+<> 2025-08-06T193110.403.json
+<> 2025-08-06T192826.403.json
+<> 2025-08-06T180806.403.json
+<> 2025-08-06T165209.403.json
+<> 2025-08-06T163330.403.json
+
+###
+GET http://localhost:8080/tutorials/testTutorial1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0VXNlciIsImV4cCI6MTc1NDUyMDI4NiwiaWF0IjoxNzU0NTE5Mzg2LCJyb2xlcyI6WyJST0xFX1VTRVIiXX0.CpFsH5CjyscBCxFqugoMUkpX_xVT2uWlZbikECLZQv8
+
+<> 2025-08-07T003416.200.json
+
+###
+PATCH http://localhost:8080/tutorials/testTutorial1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhdXRoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0TW9kIiwiZXhwIjoxNzU0OTEzNDk2LCJpYXQiOjE3NTQ5MTI1OTYsInJvbGVzIjpbIlJPTEVfTU9ERVJBVE9SIiwiUk9MRV9VU0VSIl19.GqGxCI82V1j8_Dr-cP7GbcKgzkw3JeEUHbINO6dUQoA
+
+{
+  "title": "reNameTitle"
+}
+
+###
+DELETE http://localhost:8080/tutorials/testTutorial1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0TW9kIiwiZXhwIjoxNzU0NTY1ODAyLCJpYXQiOjE3NTQ1MjI2MDJ9.KVp7PwjNIdZfNIkwBpdgEtSkwtMupCTBgL_VmAbhfI8
+
+<> 2025-08-07T012529.403.json
+<> 2025-08-07T012420.200.txt
+<> 2025-08-07T005717.500.json
+<> 2025-08-07T005222.500.json
+<> 2025-08-07T004652.400.json
+
+###
+POST http://localhost:8080/tutorials
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJyZWZyZXNoLXNlcnZpY2UiLCJzdWIiOiJ0ZXN0TW9kIiwiZXhwIjoxNzU0NTY1ODAyLCJpYXQiOjE3NTQ1MjI2MDJ9.KVp7PwjNIdZfNIkwBpdgEtSkwtMupCTBgL_VmAbhfI8
+
+{
+  "title": "testTutorial4",
+  "description": "Sicherheit bezeichnet allgemein den Zustand, der für Individuen, Gemeinschaften sowie andere Lebewesen, Objekte und Systeme frei von unvertretbaren Risiken ist oder als gefahrenfrei angesehen wird.",
+  "text": "Allgemein wird Sicherheit jedoch nur als relativer Zustand der Gefahrenfreiheit angesehen, der stets nur für einen bestimmten Zeitraum, eine bestimmte Umgebung oder unter bestimmten Bedingungen gegeben ist. Im Extremfall können sämtliche Sicherheitsvorkehrungen versagen, etwa bei Vorkommnissen, die sich nicht beeinflussen oder voraussehen lassen (beispielsweise einem Naturereignis). Sicherheit bedeutet daher nicht, dass Beeinträchtigungen vollständig ausgeschlossen sind, sondern nur, dass sie hinreichend (beispielsweise im Vergleich zum allgemeinen „natürlichen“ Risiko einer schweren Erkrankung) unwahrscheinlich sind. "
+}
+
+<> 2025-08-07T012749.403.json
+<> 2025-08-07T012624.200.json
